@@ -1,7 +1,7 @@
 # უმცირესი საერთო ჯერადი - LCM
 
 # წინა ამოცანის ფაილიდან ვიღებთ უკვე დაწერილ gcd ფუნქციას
-from Homework_N4 import gcd
+from Homework_N4/Task_N2 import gcd
 
 
 def print_lcm(a, b):
