@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="17e4520b-f427-4f29-8706-14ab67c27f4c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Homework_N4/Task_N1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Homework_N4/Task_N2.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -88,8 +87,8 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="~\PycharmProjects\Python_web_programing_saba_siradze\.venv" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Homework_N3" />
+      <option name="SDK_NAME" value="Python 3.14 (PythonProject)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Homework_N4" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
@@ -97,7 +96,7 @@
       <module name="" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Homework_N3/Task_N2.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Homework_N4/Task_N2.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -209,7 +208,7 @@
       <workItem from="1792511797263" duration="325000" />
       <workItem from="1793874465589" duration="2907000" />
       <workItem from="1794303615189" duration="7000" />
-      <workItem from="1796976982546" duration="639000" />
+      <workItem from="1796976982546" duration="772000" />
     </task>
     <servers />
   </component>
@@ -218,7 +217,7 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$Task_N5.coverage" NAME="Task_N5 Coverage Results" MODIFIED="1793875860891" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N3" />
-    <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$Task_N2.coverage" NAME="Task_N2 Coverage Results" MODIFIED="1793874964970" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N3" />
+    <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$Task_N2.coverage" NAME="Task_N2 Coverage Results" MODIFIED="1796977757531" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N4" />
     <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$task_N1.coverage" NAME="task_N1 Coverage Results" MODIFIED="1792397915991" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N2" />
     <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$task_N3.coverage" NAME="task_N3 Coverage Results" MODIFIED="1792398541458" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N2" />
     <SUITE FILE_PATH="coverage/Python_web_programing_saba_siradze$Task_N4.coverage" NAME="Task_N4 Coverage Results" MODIFIED="1793875463564" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Homework_N3" />
