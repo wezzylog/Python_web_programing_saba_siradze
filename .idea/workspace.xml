@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="17e4520b-f427-4f29-8706-14ab67c27f4c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Homework_N4/Task_N2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Homework_N4/Task_N3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Homework_N4/Task_N4.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -208,7 +209,7 @@
       <workItem from="1792511797263" duration="325000" />
       <workItem from="1793874465589" duration="2907000" />
       <workItem from="1794303615189" duration="7000" />
-      <workItem from="1796976982546" duration="772000" />
+      <workItem from="1796976982546" duration="1509000" />
     </task>
     <servers />
   </component>
